@@ -1,0 +1,63 @@
+OFS (Object File System) is a filesystem for accessing the registry, devices and filesystems.
+
+# Structure
+* Registry
+ * System
+ * Applications
+ * User
+ * Settings
+* Devices
+ * Input
+  * Keyboards
+   * 0
+  * Mouse
+   * 0
+  * Joypad
+   * 0
+   * 1
+  * Generic
+ * Webcams
+  * 0
+ * Video
+  * 0
+  * 1
+ * Audio
+  * 0
+ * PCI
+  * 0
+  * 1
+  * 2
+ * Serial
+  * 0
+  * 1
+ * Parallel
+ * Network
+  * 0
+ * Terminals
+  * 0
+  * 1
+  * 2
+  * 3
+ * GraphicalTerminals
+  * 0
+ * Clock
+ * Cpus
+  * 0
+  * 1
+  * 2
+  * 3
+ * Disks
+  * 0
+  * 1
+  * 2
+ * Roms
+  * Bios
+  * Video
+  * External0
+ * Modems
+  * 0
+ * Lightpens
+  * 0
+  * 1
+ * SystemInfo
+ * Random
